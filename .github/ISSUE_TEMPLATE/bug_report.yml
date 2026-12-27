@@ -1,0 +1,65 @@
+name: Report a bug
+description: Something in a Zen Bassmasters game or app is broken or behaving oddly.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping. Everything you post here is **public**, so please leave out personal details, passwords and keys.
+
+        For a security problem, don't use this form. Email security@zenbassmasters.com instead.
+  - type: dropdown
+    id: game
+    attributes:
+      label: Which game or app?
+      options:
+        - No Moon
+        - Shards of Concord
+        - ZenInSpace
+        - Zen Boot to the Head
+        - ZenSpaceTrain
+        - Tesserword
+        - ZenKaiju Inc.
+        - Bling Gnome
+        - ZenSpacePinball
+        - ZenTheMagish
+        - ZenTrek
+        - AudioBookMaker
+        - Zen Avatar Maker
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Which version?
+      description: The build shown on the game's download page or in the file you downloaded, for example build-3. For browser games, the day you played.
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where were you playing?
+      options:
+        - Windows
+        - Linux
+        - In a web browser on a computer
+        - In a web browser on a phone or tablet
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What were you doing just before?
+      description: If you can make it happen again, list the steps.
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots, error messages or anything else
+      description: Drag pictures in here. Your graphics card and how much memory you have can help with crashes.
